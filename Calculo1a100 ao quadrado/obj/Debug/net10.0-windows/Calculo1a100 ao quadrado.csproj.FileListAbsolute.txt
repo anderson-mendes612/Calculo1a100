@@ -1,0 +1,16 @@
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\bin\Debug\net10.0-windows\Calculo1a100 ao quadrado.exe
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\bin\Debug\net10.0-windows\Calculo1a100 ao quadrado.deps.json
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\bin\Debug\net10.0-windows\Calculo1a100 ao quadrado.runtimeconfig.json
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\bin\Debug\net10.0-windows\Calculo1a100 ao quadrado.dll
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\bin\Debug\net10.0-windows\Calculo1a100 ao quadrado.pdb
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100_ao_quadrado.Form1.resources
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.csproj.GenerateResource.cache
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.AssemblyInfoInputs.cache
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.AssemblyInfo.cs
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.csproj.CoreCompileInputs.cache
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.dll
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\refint\Calculo1a100 ao quadrado.dll
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.pdb
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\Calculo1a100 ao quadrado.genruntimeconfig.cache
+C:\Users\ander\source\repos\Calculo1a100 ao quadrado\obj\Debug\net10.0-windows\ref\Calculo1a100 ao quadrado.dll

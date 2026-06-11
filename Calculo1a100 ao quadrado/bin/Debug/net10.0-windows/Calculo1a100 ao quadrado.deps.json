@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Calculo1a100 ao quadrado/1.0.0": {
+        "runtime": {
+          "Calculo1a100 ao quadrado.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Calculo1a100 ao quadrado/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
